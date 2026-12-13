@@ -23,6 +23,8 @@ function SEOHead() {
         "@type": "LocalBusiness",
         "@id": "https://baghyahomeneeds.site/#business",
         "name": "Baghya Home Needs",
+        "legalName": "Baghya Home Needs",
+        "taxID": "33AAZFB6337J1ZY",
         "description": "Your trusted neighborhood store in Madurai offering quality home essentials, gifts, toys, stationery, cookware, and more at unbeatable prices.",
         "url": "https://baghyahomeneeds.site/",
         "telephone": "+91-9566476768",
@@ -792,37 +794,43 @@ export default function BaghyaHomeNeeds() {
       icon: Package,
       title: "Plastics",
       items: "Buckets, Mugs, Storage Containers, Organizers, Kitchen & Home Essentials",
-      gradient: "from-pink-500 to-rose-500"
+      gradient: "from-pink-500 to-rose-500",
+      price: "₹10 – ₹500"
     },
     {
       icon: Gift,
       title: "Toys",
       items: "Fun & Educational Toys for All Ages",
-      gradient: "from-fuchsia-500 to-pink-500"
+      gradient: "from-fuchsia-500 to-pink-500",
+      price: "₹50 – ₹2,000"
     },
     {
       icon: Pencil,
       title: "Stationery",
       items: "Complete Range of School & Office Supplies",
-      gradient: "from-rose-500 to-pink-500"
+      gradient: "from-rose-500 to-pink-500",
+      price: "₹5 – ₹500"
     },
     {
       icon: Gift,
       title: "Gifts",
       items: "Perfect Gift Items for Every Occasion",
-      gradient: "from-pink-600 to-rose-600"
+      gradient: "from-pink-600 to-rose-600",
+      price: "₹25 – ₹1,000"
     },
     {
       icon: Sparkles,
       title: "Fancy Items",
       items: "Chains, Bangles, Earrings & More",
-      gradient: "from-pink-500 to-fuchsia-500"
+      gradient: "from-pink-500 to-fuchsia-500",
+      price: "₹15 – ₹800"
     },
     {
       icon: UtensilsCrossed,
       title: "Cookware",
       items: "Stainless Steel, Iron, Kitchen Utensils",
-      gradient: "from-rose-600 to-pink-600"
+      gradient: "from-rose-600 to-pink-600",
+      price: "₹100 – ₹5,000"
     }
   ];
 
@@ -1213,6 +1221,9 @@ export default function BaghyaHomeNeeds() {
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Discover our diverse collection of quality products for every need
             </p>
+            <p className="text-sm text-gray-500 mt-3">
+              All prices are in Indian Rupees (INR, ₹) and include GST. Exact prices are confirmed when you order.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -1241,6 +1252,9 @@ export default function BaghyaHomeNeeds() {
                   </div>
                   <div className="p-6">
                     <p className="text-gray-600 leading-relaxed">{category.items}</p>
+                    <p className="mt-4 inline-block bg-pink-50 text-pink-700 font-semibold px-4 py-1 rounded-full text-sm">
+                      Price range: {category.price}
+                    </p>
                   </div>
                 </div>
               );
@@ -1342,6 +1356,41 @@ export default function BaghyaHomeNeeds() {
         </div>
       </section>
 
+      {/* How to Order & Pay Section */}
+      <section data-section="order-info" className="py-20 bg-gradient-to-br from-pink-50 to-rose-50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
+              <span className="bg-gradient-to-r from-pink-600 to-rose-600 bg-clip-text text-transparent">
+                How to Order &amp; Pay
+              </span>
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="bg-white rounded-2xl p-6 shadow-lg">
+                <Phone className="w-8 h-8 text-pink-600 mb-3" />
+                <h3 className="font-bold text-gray-800 mb-2">1. Place Your Order</h3>
+                <p className="text-gray-600 text-sm">Visit our store, or call or WhatsApp us at <a href="tel:+919566476768" className="text-pink-600 font-semibold">95664 76768</a>.</p>
+              </div>
+              <div className="bg-white rounded-2xl p-6 shadow-lg">
+                <ShoppingBag className="w-8 h-8 text-pink-600 mb-3" />
+                <h3 className="font-bold text-gray-800 mb-2">2. Pay Securely</h3>
+                <p className="text-gray-600 text-sm">Pay in ₹ (INR) by UPI, card, net banking or our secure payment link. Delivery orders are paid in full in advance. In store, we also accept cash.</p>
+              </div>
+              <div className="bg-white rounded-2xl p-6 shadow-lg">
+                <Package className="w-8 h-8 text-pink-600 mb-3" />
+                <h3 className="font-bold text-gray-800 mb-2">3. Delivery or Pickup</h3>
+                <p className="text-gray-600 text-sm">Home delivery within Madurai in 1–3 working days, or collect from our store. <a href="/shipping-policy.html" className="text-pink-600 underline">Delivery policy</a></p>
+              </div>
+              <div className="bg-white rounded-2xl p-6 shadow-lg">
+                <Star className="w-8 h-8 text-pink-600 mb-3" />
+                <h3 className="font-bold text-gray-800 mb-2">4. Check Your Items</h3>
+                <p className="text-gray-600 text-sm">All sales are final, with no returns. Please check items at purchase or delivery. Orders cancelled before dispatch are refunded in full. <a href="/refund-policy.html" className="text-pink-600 underline">Refund policy</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Google Map Embed Section */}
       <section className="py-20 bg-white" itemScope itemType="https://schema.org/Map">
         <div className="container mx-auto px-4">
@@ -1387,6 +1436,11 @@ export default function BaghyaHomeNeeds() {
               <p className="text-gray-400 leading-relaxed">
                 Your trusted partner for all home essentials in Madurai. Quality products, great prices, exceptional service.
               </p>
+              <div className="mt-6 text-sm text-gray-400 space-y-1">
+                <p><span className="text-gray-300 font-semibold">Baghya Home Needs</span> (Partnership Firm)</p>
+                <p>GSTIN: <span className="text-gray-300 font-semibold">33AAZFB6337J1ZY</span></p>
+                <p>Near Koodal Flour Mill, Nagamalai Pudukottai, Madurai, Tamil Nadu 625019</p>
+              </div>
             </div>
             
             <div>
@@ -1452,7 +1506,13 @@ export default function BaghyaHomeNeeds() {
           </div>
           
           <div className="border-t border-gray-800 pt-8 text-center">
-            <p className="text-gray-500">&copy; 2025 Baghya Home Needs. All rights reserved.</p>
+            <nav aria-label="Policies" className="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-4 text-sm">
+              <a href="/terms.html" className="hover:text-pink-400 transition-colors">Terms of Service</a>
+              <a href="/privacy-policy.html" className="hover:text-pink-400 transition-colors">Privacy Policy</a>
+              <a href="/refund-policy.html" className="hover:text-pink-400 transition-colors">Return, Refund &amp; Cancellation</a>
+              <a href="/shipping-policy.html" className="hover:text-pink-400 transition-colors">Shipping &amp; Delivery</a>
+            </nav>
+            <p className="text-gray-500">&copy; 2026 Baghya Home Needs (Partnership Firm). All rights reserved.</p>
           </div>
         </div>
       </footer>
