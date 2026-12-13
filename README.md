@@ -11,7 +11,6 @@ This is a beautiful, responsive React website for Baghya Home Needs - a trusted 
 - 📞 Contact buttons (WhatsApp, Phone, Email)
 - 🌟 Modern animations and hover effects
 - 🔍 SEO optimized with meta tags
-- 🪔 Diwali-themed promotional content
 
 ## Getting Started
 

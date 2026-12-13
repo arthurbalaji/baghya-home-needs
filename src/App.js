@@ -8,7 +8,6 @@ import {
   trackUserEngagement,
   trackLocationInteraction,
   trackSocialMediaClick,
-  trackPromotionView,
   trackMenuInteraction,
   setUserAnalyticsProperties,
   startSession,
@@ -26,7 +25,7 @@ function SEOHead() {
         "name": "Baghya Home Needs",
         "description": "Your trusted neighborhood store in Madurai offering quality home essentials, gifts, toys, stationery, cookware, and more at unbeatable prices.",
         "url": "https://baghyahomeneeds.site/",
-        "telephone": "+91-9344398253",
+        "telephone": "+91-9566476768",
         "email": "baghyahomeneeds@gmail.com",
         "address": {
           "@type": "PostalAddress",
@@ -81,7 +80,7 @@ function SEOHead() {
         },
         "sameAs": [
           "https://www.instagram.com/baghyahomeneeds4/",
-          "https://wa.me/919344398253",
+          "https://wa.me/919566476768",
           "https://goo.gl/maps/baghyahomeneeds"
         ],
         "foundingDate": "2020",
@@ -136,27 +135,6 @@ function SEOHead() {
               "category": "Kitchen & Dining"
             }
           ]
-        },
-        "event": {
-          "@type": "Event",
-          "name": "Diwali Special Offers",
-          "description": "Special Diwali discounts on all home essentials at Baghya Home Needs",
-          "startDate": "2025-10-01",
-          "endDate": "2025-11-15",
-          "eventStatus": "https://schema.org/EventScheduled",
-          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-          "location": {
-            "@type": "Place",
-            "name": "Baghya Home Needs",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Near Koodal Flour Mill, Nagamalai Pudukottai",
-              "addressLocality": "Madurai",
-              "addressRegion": "Tamil Nadu",
-              "postalCode": "625019",
-              "addressCountry": "IN"
-            }
-          }
         }
       },
       {
@@ -180,7 +158,7 @@ function SEOHead() {
         "logo": "https://baghyahomeneeds.site/logo.png",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "+91-9344398253",
+          "telephone": "+91-9566476768",
           "contactType": "customer service",
           "availableLanguage": ["English", "Tamil", "Hindi"],
           "areaServed": "Madurai"
@@ -203,10 +181,10 @@ function SEOHead() {
       <link rel="canonical" href="https://baghyahomeneeds.site/" />
       
       {/* Primary Meta Tags */}
-      <title>Baghya Home Needs | #1 Premium Home Essentials Store in Madurai | Diwali Special Offers 2025</title>
-      <meta name="title" content="Baghya Home Needs | #1 Premium Home Essentials Store in Madurai | Diwali Special Offers 2025" />
-      <meta name="description" content="🏆 Madurai's most trusted home essentials store since 2020! 🎉 Special Diwali offers on premium plastics, educational toys, quality stationery, durable cookware & unique gifts. ⭐ 4.9★ rated by 1200+ families | 📍 Nagamalai Pudukottai | 📞 9344398253 | 🕘 Open All Days 9AM-9PM | 🚚 Best prices guaranteed with home delivery!" />
-      <meta name="keywords" content="Baghya Home Needs Madurai, premium home essentials Madurai, Diwali festival offers 2025, plastic containers storage Madurai, educational toys children Madurai, school office stationery Madurai, stainless steel cookware Madurai, unique gifts Madurai, Nagamalai Pudukottai shopping, home needs store Tamil Nadu, quality household products Madurai, affordable home essentials, bulk purchase discounts Madurai, home delivery Madurai, family store Tamil Nadu, kitchenware Madurai, storage solutions Madurai" />
+      <title>Baghya Home Needs | #1 Premium Home Essentials Store in Madurai | Quality Products at Best Prices</title>
+      <meta name="title" content="Baghya Home Needs | #1 Premium Home Essentials Store in Madurai | Quality Products at Best Prices" />
+      <meta name="description" content="🏆 Madurai's most trusted home essentials store since 2020! 🛍️ Great prices on premium plastics, educational toys, quality stationery, durable cookware & unique gifts. ⭐ 4.9★ rated by 1200+ families | 📍 Nagamalai Pudukottai | 📞 9566476768 | 🕘 Open All Days 9AM-9PM | 🚚 Best prices guaranteed with home delivery!" />
+      <meta name="keywords" content="Baghya Home Needs Madurai, premium home essentials Madurai, best price home products Madurai, plastic containers storage Madurai, educational toys children Madurai, school office stationery Madurai, stainless steel cookware Madurai, unique gifts Madurai, Nagamalai Pudukottai shopping, home needs store Tamil Nadu, quality household products Madurai, affordable home essentials, bulk purchase discounts Madurai, home delivery Madurai, family store Tamil Nadu, kitchenware Madurai, storage solutions Madurai" />
       <meta name="author" content="Baghya Home Needs Team" />
       <meta name="publisher" content="Baghya Home Needs" />
       <meta name="copyright" content="© 2025 Baghya Home Needs. All rights reserved." />
@@ -243,8 +221,8 @@ function SEOHead() {
       {/* Open Graph / Facebook */}
       <meta property="og:type" content="business.business" />
       <meta property="og:url" content="https://baghyahomeneeds.site/" />
-      <meta property="og:title" content="Baghya Home Needs | Premium Home Essentials Store in Madurai | Diwali Offers 2025" />
-      <meta property="og:description" content="🎉 Exclusive Diwali 2025 offers on premium home essentials! ⭐ 4.9★ rated by 1200+ families in Madurai. 🏆 Quality plastics, toys, stationery, cookware & gifts. 📍 Nagamalai Pudukottai | � Open All Days 9AM-9PM | �🚚 Home delivery available!" />
+      <meta property="og:title" content="Baghya Home Needs | Premium Home Essentials Store in Madurai | Quality Products at Best Prices" />
+      <meta property="og:description" content="🛍️ Quality home essentials at the best prices! ⭐ 4.9★ rated by 1200+ families in Madurai. 🏆 Quality plastics, toys, stationery, cookware & gifts. 📍 Nagamalai Pudukottai | 🕘 Open All Days 9AM-9PM | 🚚 Home delivery available!" />
       <meta property="og:image" content="https://baghyahomeneeds.site/web-app-manifest-512x512.png" />
       <meta property="og:image:secure_url" content="https://baghyahomeneeds.site/web-app-manifest-512x512.png" />
       <meta property="og:image:width" content="512" />
@@ -260,14 +238,14 @@ function SEOHead() {
       <meta property="business:contact_data:region" content="Tamil Nadu" />
       <meta property="business:contact_data:postal_code" content="625019" />
       <meta property="business:contact_data:country_name" content="India" />
-      <meta property="business:contact_data:phone_number" content="+91-9344398253" />
+      <meta property="business:contact_data:phone_number" content="+91-9566476768" />
       <meta property="business:contact_data:email" content="baghyahomeneeds@gmail.com" />
       
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:url" content="https://baghyahomeneeds.site/" />
-      <meta name="twitter:title" content="Baghya Home Needs | Premium Home Essentials Store Madurai | Diwali 2025 Offers" />
-      <meta name="twitter:description" content="🎉 Exclusive Diwali 2025 offers! ⭐ 4.9★ rated by 1200+ families. Premium home essentials, toys, cookware & gifts. 📍 Nagamalai, Madurai � Open All Days 9AM-9PM �🚚 Home delivery!" />
+      <meta name="twitter:title" content="Baghya Home Needs | Premium Home Essentials Store Madurai | Quality Products at Best Prices" />
+      <meta name="twitter:description" content="🛍️ Quality products at great prices! ⭐ 4.9★ rated by 1200+ families. Premium home essentials, toys, cookware & gifts. 📍 Nagamalai, Madurai | 🕘 Open All Days 9AM-9PM | 🚚 Home delivery!" />
       <meta name="twitter:image" content="https://baghyahomeneeds.site/web-app-manifest-512x512.png" />
       <meta name="twitter:image:alt" content="Baghya Home Needs - Madurai's Most Trusted Home Essentials Store" />
       <meta name="twitter:creator" content="@baghyahomeneeds4" />
@@ -399,8 +377,6 @@ export default function BaghyaHomeNeeds() {
       landing_page: 'home'
     });
 
-    // Track promotion view for Diwali offers
-    trackPromotionView('Diwali Special Offers 2025');
     
     // Track session duration on page unload
     const handleBeforeUnload = () => {
@@ -553,15 +529,15 @@ export default function BaghyaHomeNeeds() {
           "name": "Where is Baghya Home Needs located in Madurai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We are located at Near Koodal Flour Mill, Nagamalai Pudukottai, Madurai, Tamil Nadu 625019. You can easily find us using Google Maps or call us at 9344398253 for directions."
+            "text": "We are located at Near Koodal Flour Mill, Nagamalai Pudukottai, Madurai, Tamil Nadu 625019. You can easily find us using Google Maps or call us at 9566476768 for directions."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you offer Diwali special discounts?",
+          "name": "Do you offer discounts and offers?",
           "acceptedAnswer": {
             "@type": "Answer", 
-            "text": "Yes! We have special Diwali offers running on all our products. Visit our store or contact us on WhatsApp at 9344398253 to know about current discounts and deals."
+            "text": "Yes! We offer great prices and regular offers across all our products. Visit our store or contact us on WhatsApp at 9566476768 to know about current discounts and deals."
           }
         },
         {
@@ -569,7 +545,7 @@ export default function BaghyaHomeNeeds() {
           "name": "What are your store timings?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We are open Monday to Sunday from 9:00 AM to 9:00 PM. You can visit us anytime during these hours or call us at 9344398253."
+            "text": "We are open Monday to Sunday from 9:00 AM to 9:00 PM. You can visit us anytime during these hours or call us at 9566476768."
           }
         }
       ]
@@ -763,7 +739,7 @@ export default function BaghyaHomeNeeds() {
           "postalCode": "625019",
           "addressCountry": "IN"
         },
-        "telephone": "+91-9344398253"
+        "telephone": "+91-9566476768"
       },
       "reviewRating": {
         "@type": "Rating",
@@ -866,11 +842,11 @@ export default function BaghyaHomeNeeds() {
 
       {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919344398253"
+        href="https://wa.me/919566476768"
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => {
-          trackContactConversion('whatsapp', '9344398253');
+          trackContactConversion('whatsapp', '9566476768');
           trackSocialMediaClick('whatsapp');
           trackUserEngagement('floating_button_click', 'whatsapp');
         }}
@@ -903,13 +879,13 @@ export default function BaghyaHomeNeeds() {
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center gap-6">
               <a 
-                href="tel:9344398253" 
+                href="tel:9566476768" 
                 onClick={() => {
-                  trackContactConversion('phone', '9344398253');
+                  trackContactConversion('phone', '9566476768');
                   trackMenuInteraction('call_button', false);
                 }}
                 className="text-gray-700 hover:text-pink-600 transition-all duration-300 font-medium hover:scale-105 transform"
-                aria-label="Call us at 9344398253"
+                aria-label="Call us at 9566476768"
               >
                 <Phone className="w-5 h-5 inline mr-2" />
                 Call Us
@@ -979,14 +955,14 @@ export default function BaghyaHomeNeeds() {
           {mobileMenuOpen && (
             <div className="md:hidden bg-white border-t border-gray-200 py-4 space-y-2">
               <a 
-                href="tel:9344398253" 
+                href="tel:9566476768" 
                 className="flex items-center gap-3 px-4 py-3 text-gray-700 hover:text-pink-600 hover:bg-pink-50 transition-all duration-300 rounded-lg mx-2"
                 onClick={() => {
                   setMobileMenuOpen(false); 
-                  trackContactConversion('phone', '9344398253');
+                  trackContactConversion('phone', '9566476768');
                   trackMenuInteraction('call_button', true);
                 }}
-                aria-label="Call us at 9344398253"
+                aria-label="Call us at 9566476768"
               >
                 <Phone className="w-5 h-5" />
                 Call Us
@@ -1044,18 +1020,18 @@ export default function BaghyaHomeNeeds() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
-              <div className="inline-flex items-center gap-2 bg-gradient-to-r from-pink-500 to-rose-500 text-white px-6 py-2 rounded-full text-sm font-bold mb-8 shadow-lg animate-bounce hover:scale-105 transition-transform duration-300">
-                <Sparkles className="w-4 h-4 animate-spin" />
-                SPECIAL DIWALI OFFERS
-                <Sparkles className="w-4 h-4 animate-spin" />
+              <div className="inline-flex items-center gap-2 bg-gradient-to-r from-pink-500 to-rose-500 text-white px-6 py-2 rounded-full text-sm font-bold mb-8 shadow-lg hover:scale-105 transition-transform duration-300">
+                <Sparkles className="w-4 h-4" />
+                MADURAI'S TRUSTED HOME NEEDS STORE
+                <Sparkles className="w-4 h-4" />
               </div>
               
               <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight" itemProp="name">
                 <span className="bg-gradient-to-r from-pink-600 to-rose-600 bg-clip-text text-transparent">
-                  Celebrate Diwali
+                  Everything Your Home Needs
                 </span>
                 <br />
-                <span className="text-gray-800">with Style &amp; Savings</span>
+                <span className="text-gray-800">Quality &amp; Savings Every Day</span>
               </h1>
               
               <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed" itemProp="description">
@@ -1072,11 +1048,11 @@ export default function BaghyaHomeNeeds() {
 
               <div className="flex flex-wrap justify-center gap-4 mb-12">
                 <a
-                  href="https://wa.me/919344398253"
+                  href="https://wa.me/919566476768"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => {
-                    trackContactConversion('whatsapp', '9344398253');
+                    trackContactConversion('whatsapp', '9566476768');
                     trackSocialMediaClick('whatsapp');
                     trackUserEngagement('hero_cta_click', 'whatsapp');
                   }}
@@ -1089,9 +1065,9 @@ export default function BaghyaHomeNeeds() {
                   <span>WhatsApp Us</span>
                 </a>
                 <a
-                  href="tel:9344398253"
+                  href="tel:9566476768"
                   onClick={() => {
-                    trackContactConversion('phone', '9344398253');
+                    trackContactConversion('phone', '9566476768');
                     trackUserEngagement('hero_cta_click', 'phone');
                   }}
                   className="bg-white hover:bg-gray-50 text-pink-600 border-2 border-pink-500 px-8 py-4 rounded-full font-semibold flex items-center gap-3 transition-all duration-300 hover:scale-105 hover:shadow-2xl shadow-lg btn-hover"
@@ -1148,10 +1124,10 @@ export default function BaghyaHomeNeeds() {
                   <span className="text-gray-800" itemProp="name">Baghya Home Needs</span>
                 </h2>
                 <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                  Your trusted neighborhood destination in Nagamalai Pudukottai, Madurai. We pride ourselves on offering a comprehensive selection of quality home essentials, from kitchen basics to festive decorations.
+                  Your trusted neighborhood destination in Nagamalai Pudukottai, Madurai. We pride ourselves on offering a comprehensive selection of quality home essentials, from kitchen basics to gifts and decorations.
                 </p>
                 <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                  Experience personalized service and discover unbeatable Diwali discounts across all our product categories. Visit our store today and bring home quality at the best prices.
+                  Experience personalized service and discover great prices across all our product categories. Visit our store today and bring home quality at the best prices.
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-center gap-3 bg-pink-50 border-l-4 border-pink-500 px-6 py-4 rounded-r-lg">
@@ -1283,7 +1259,7 @@ export default function BaghyaHomeNeeds() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 bg-white text-pink-600 px-6 py-3 rounded-full font-bold text-lg mb-8 shadow-xl">
-              🪔 LIMITED TIME DIWALI SALE 🪔
+              🛍️ VISIT OUR STORE 🛍️
             </div>
             
             <h2 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
@@ -1291,16 +1267,16 @@ export default function BaghyaHomeNeeds() {
             </h2>
             
             <p className="text-xl md:text-2xl mb-12 text-pink-100 leading-relaxed">
-              Light up your home this Diwali with our exclusive collection and unbeatable discounts on all products
+              Explore our wide collection of quality home essentials at prices you'll love
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               <a
-                href="https://wa.me/919344398253"
+                href="https://wa.me/919566476768"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
-                  trackContactConversion('whatsapp', '9344398253');
+                  trackContactConversion('whatsapp', '9566476768');
                   trackSocialMediaClick('whatsapp');
                   trackUserEngagement('cta_section_click', 'whatsapp');
                 }}
@@ -1314,9 +1290,9 @@ export default function BaghyaHomeNeeds() {
               </a>
               
               <a
-                href="tel:9344398253"
+                href="tel:9566476768"
                 onClick={() => {
-                  trackContactConversion('phone', '9344398253');
+                  trackContactConversion('phone', '9566476768');
                   trackUserEngagement('cta_section_click', 'phone');
                 }}
                 className="bg-white text-pink-600 hover:bg-pink-50 px-8 py-4 rounded-full font-bold flex items-center gap-3 transition-all duration-300 hover:scale-105 shadow-xl text-lg"
@@ -1430,8 +1406,8 @@ export default function BaghyaHomeNeeds() {
                 </div>
                 <div className="flex items-center gap-3">
                   <Phone className="w-5 h-5 text-pink-500 flex-shrink-0" />
-                  <a href="tel:9344398253" className="hover:text-pink-400 transition-colors">
-                    9344398253
+                  <a href="tel:9566476768" className="hover:text-pink-400 transition-colors">
+                    9566476768
                   </a>
                 </div>
                 <div className="flex items-center gap-3">

@@ -88,7 +88,6 @@ export const trackSocialMediaClick = (platform) => {
 export const trackPromotionView = (promotionName) => {
   logEvent(analytics, 'promotion_view', {
     promotion_name: promotionName,
-    promotion_period: 'Diwali 2025',
     timestamp: new Date().toISOString()
   });
 };
